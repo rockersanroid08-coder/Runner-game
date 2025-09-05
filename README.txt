@@ -1,0 +1,1 @@
+Place your APK file here. Do NOT commit APKs >100MB to GitHub (use GitHub Releases or external storage).
